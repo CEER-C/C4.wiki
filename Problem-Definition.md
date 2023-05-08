@@ -15,3 +15,4 @@
 |10|Do you want the robot to be made of acrylic, wood or metal?|Acrylic |Constraint |
 |11|What should be the speed of the machine?|Atleast pick and load 2 boxes in 1 min. |Objective|
 |12|Machine should work on AC or DC? |AC |Objective |
+## 1.2 Basic Survey and Requirements
