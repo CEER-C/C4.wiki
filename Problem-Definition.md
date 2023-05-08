@@ -1,6 +1,6 @@
 # Need Statement:
 ## 1.1 Question and Answers
-                 Table 1: Questions and answers
+                      Table 1: Questions and answers
 |**Sl no**|**Questions**|**Answer**|**Objective/Function/Constraint**|
 |---------|-------------|----------|---------------------------------|
 |1|Should the machine be automatic, semi-automatic, manual?|Semi-automatic |Objective|
