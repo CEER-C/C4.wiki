@@ -8,11 +8,39 @@
 |3|Under what budget the do you need your robot?|Under Rs.5000|Constraint|
 |4|What should be the size of the robot?|2ftx2ftx2t|Constraint|
 |5|What should be the load capacity?|100gms|Constraint|
-|6|What should be the flexibility of the robot?|3 Axis |Function|
+|6|What should be the flexibility of the robot?|3 Axis |Objective|
 |7|Do you need any indications?|Indicate green light while working and red light while at rest. |Function|
 |8|Do you want the gripper to be magnetic, mechanical or electric?|Mechanical |Objective|
 |9|What may be the dimension of the object to be picked?|5cm x 5cm 5cm|Constraint|
 |10|Do you want the robot to be made of acrylic, wood or metal?|Acrylic |Constraint |
-|11|What should be the speed of the machine?|Atleast pick and load 2 boxes in 1 min. |Objective|
+|11|What should be the speed of the machine?|At least pick and load 2 boxes in 1 min. |Objective|
 |12|Machine should work on AC or DC? |AC |Objective |
+|13|How would you like to control the robot?|Application |Function|
+|14|How many objects should the robot be able to pick each cycle?|1 per cycle| Constraint|
+|15|What should be the weight of robot |Weight should not exceed 3Kgs|Constraint| 
 ## 1.2 Basic Survey and Requirements
+                      table 2: Observation from literature survey
+|**Sl no**|**Observation from surveys**|**Requirements**|
+|---------|--------------------------|--------------|
+|1|Weight of machine |It should be easy to carry and portable|
+|2|Cost|Machine should be build with minimum budget and should not exceed Rs-5000|
+|3|Number of operations |The machine should work fine for at least 8 to 10 attempts|
+|4|Number of objects to be pick and place at a time|1 object per cycle|
+|5|Materials to be used |Materials used to build, must be non toxic and light weight|
+|6|Dimensions of the object to be picked|5cm x 5cm x 5cm|
+## 1.3 Identifying Client's Objectives
+step 1:Prepare the list of design objectives
+                       
+                       table 3:Objectives identified 
+|**Sl.No**|**Objectives**|
+|---------|--------------|
+|1|Robot should be semiautomatic.|
+|2|Robot should be portable.|
+|3|Speed of robot must be moderate.|
+|4|Robot should work on AC.|
+|5|Robot should have 3 degrees of freedom.|
+|6|Robot should be User-friendly.|
+## Problem definition version 1.1:-
+
+Design an semiautomatic SCARA pick and place machine, which works on the AC current at moderate
+ speed with 3 degrees of freedom.It should be portable and user-friendly. 
