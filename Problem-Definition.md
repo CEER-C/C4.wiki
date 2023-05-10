@@ -45,6 +45,7 @@ _Design an semiautomatic robot to pick and place, which works on the AC current 
 ## 1.4 Identifying Constraints
 
 ***
+                   Table 3:Constraints identified 
 |**Sl no.**|**Constraints**|
 |----------|----------------|
 |1.|The cost of robot should not exceed 5000/-.|
