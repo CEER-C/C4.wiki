@@ -39,7 +39,7 @@
 |4|Robot should work on AC.|
 |5|Robot should have 3 degrees of freedom.|
 |6|Robot should be User-friendly.|
-## Problem definition version 1.1:-
+## Problem definition version 1.1:
 
 _Design an semiautomatic robot to pick and place, which works on the AC current at moderate speed with 3 degrees of freedom and should be portable and user-friendly._
 ## 1.4 Identifying Constraints
@@ -47,8 +47,10 @@ _Design an semiautomatic robot to pick and place, which works on the AC current 
 |**Sl no.**|**Constraints**|
 |----------|----------------|
 |1.|The cost of robot should not exceed 5000/-.|
-|2.|The size of the robot should be 2ft * 2ft * 2ft.|
+|2.|The size of the robot should be 2ft x 2ft x 2ft.|
 |3.|The robot should pick up the load of 100gms.|
 |4.|The robot should be made up of acrylic.|
 |5.|The weight of robot should not be more than 3Kgs.|
-|6.|The robot should pick 1 box of dimensions 5cm * 5cm *5cm per cycle.|
+|6.|The robot should pick 1 box of dimensions 5cm x 5cm x 5cm per cycle.|
+## Problem definition version 1.2:
+_Design an semiautomatic robot to pick and place, which works on the AC current at moderate speed with 3 degrees of freedom and should be portable and user-friendly. The robot should pick and place only one object of dimension 5cm x 5cm x 5cm at a time and complete it within maximum of 1 minute. It should be made up of non acrylic, weighing less than 3 kgs and within a size of 2ft x 2ft x 2ft with cost being within 5000/-._
