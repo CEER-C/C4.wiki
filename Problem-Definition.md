@@ -29,7 +29,6 @@
 |5|Materials to be used |Materials used to build, must be non toxic and light weight|
 |6|Dimensions of the object to be picked|5cm x 5cm x 5cm|
 ## 1.3 Identifying Client's Objectives
-step 1:Prepare the list of design objectives
                        
                        Table 3:Objectives identified 
 |**Sl.No**|**Objectives**|
