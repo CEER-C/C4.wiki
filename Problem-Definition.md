@@ -43,4 +43,4 @@ step 1:Prepare the list of design objectives
 ## Problem definition version 1.1:-
 
 Design an semiautomatic SCARA pick and place machine, which works on the AC current at moderate
- speed with 3 degrees of freedom.It should be portable and user-friendly. 
+ speed with 3 degrees of freedom .It should be portable and user-friendly. 
