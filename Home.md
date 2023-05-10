@@ -1,4 +1,4 @@
-**KLE TECHNOLOGICAL UNIVERSITY's, Dr. M. S. Sheshgiri Campus, BELAGAVI **
+**KLE TECHNOLOGICAL UNIVERSITY's, Dr. M. S. Sheshgiri Campus, BELAGAVI.** 
 
 Centre for Engineering Education and Research.
 
