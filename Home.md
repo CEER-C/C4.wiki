@@ -1,4 +1,4 @@
-KLE TECHNOLOGICAL UNIVERSITY, MSSCET, BELAGAVI CAMPUS
+KLE TECHNOLOGICAL UNIVERSITY's, Dr. M S Sheshgiri Campus, BELAGAVI 
 
 Engineering Exploration 2022-23(Even)
 
@@ -11,3 +11,4 @@ TEAM - C4
   2. Jamuna Pulpatli
   3. Soham Vhadadi
   4. Sonali Jadhav
+Project Guide: Prof. R N Chikkanngoudar
