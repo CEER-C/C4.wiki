@@ -47,8 +47,9 @@ _Design an semiautomatic robot to pick and place, which works on the AC current 
 ***
 |**Sl no.**|**Constraints**|
 |----------|----------------|
-|||
-|||
-|||
-|||
-|||
+|1.|The cost of robot should not exceed 5000/-.|
+|2.|The size of the robot should be 2ft * 2ft * 2ft.|
+|3.|The robot should pick up the load of 100gms.|
+|4.|The robot should be made up of acrylic.|
+|5.|The weight of robot should not be more than 3Kgs.|
+|6.|The robot should pick 1 box of dimensions 5cm * 5cm *5cm per cycle.|
