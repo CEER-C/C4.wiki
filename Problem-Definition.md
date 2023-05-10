@@ -43,3 +43,4 @@ A belagavi based private higher primary school needs prototypes of different ind
 ## Problem definition version 1.1:-
 
 _Design an semiautomatic robot to pick and place, which works on the AC current at moderate speed with 3 degrees of freedom and should be portable and user-friendly._
+## Identifying Constraints
