@@ -42,5 +42,5 @@ step 1:Prepare the list of design objectives
 |6|Robot should be User-friendly.|
 ## Problem definition version 1.1:-
 
-_Design an semiautomatic SCARA pick and place machine, which works on the AC current at moderate_
- _speed with 3 degrees of freedom and should be portable and user-friendly. _
+_Design an semiautomatic SCARA pick and place machine, which works on the AC current at moderate
+ speed with 3 degrees of freedom and should be portable and user-friendly._
