@@ -1,4 +1,5 @@
 ## Need Statement:
+A belagavi based private higher primary school needs prototypes of different industrial robot configuration for students to understand the basic of robots and create the interest in field of robotics
 ## 1.1 Question and Answers
                       Table 1: Questions and answers
 |**Sl no**|**Questions**|**Answer**|**Objective/Function/Constraint**|
