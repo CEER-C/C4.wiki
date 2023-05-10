@@ -4,7 +4,7 @@
 |**Sl no**|**Questions**|**Answer**|**Objective/Function/Constraint**|
 |---------|-------------|----------|---------------------------------|
 |1|Should the machine be automatic, semi-automatic, manual?|Semi-automatic |Objective|
-|2|DO you want robot to be fixed or portable?|Fixed |Objective|
+|2|Do you want robot to be fixed or portable?|Fixed |Objective|
 |3|Under what budget the do you need your robot?|Under Rs.5000|Constraint|
 |4|What should be the size of the robot?|2ftx2ftx2t|Constraint|
 |5|What should be the load capacity?|100gms|Constraint|
@@ -42,5 +42,5 @@ step 1:Prepare the list of design objectives
 |6|Robot should be User-friendly.|
 ## Problem definition version 1.1:-
 
-Design an semiautomatic SCARA pick and place machine, which works on the AC current at moderate
- speed with 3 degrees of freedom .It should be portable and user-friendly. 
+_Design an semiautomatic SCARA pick and place machine, which works on the AC current at moderate_
+ _speed with 3 degrees of freedom and should be portable and user-friendly. _
