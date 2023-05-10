@@ -43,8 +43,6 @@
 
 _Design an semiautomatic robot to pick and place, which works on the AC current at moderate speed with 3 degrees of freedom and should be portable and user-friendly._
 ## 1.4 Identifying Constraints
-
-***
                    Table 3:Constraints identified 
 |**Sl no.**|**Constraints**|
 |----------|----------------|
