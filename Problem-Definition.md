@@ -19,7 +19,7 @@
 |14|How many objects should the robot be able to pick each cycle?|1 per cycle| Constraint|
 |15|What should be the weight of robot |Weight should not exceed 3Kgs|Constraint| 
 ## 1.2 Basic Survey and Requirements
-                      table 2: Observation from literature survey
+                      Table 2: Observation from literature survey
 |**Sl no**|**Observation from surveys**|**Requirements**|
 |---------|--------------------------|--------------|
 |1|Weight of machine |It should be easy to carry and portable|
@@ -31,7 +31,7 @@
 ## 1.3 Identifying Client's Objectives
 step 1:Prepare the list of design objectives
                        
-                       table 3:Objectives identified 
+                       Table 3:Objectives identified 
 |**Sl.No**|**Objectives**|
 |---------|--------------|
 |1|Robot should be semiautomatic.|
