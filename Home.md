@@ -1,6 +1,8 @@
 **KLE TECHNOLOGICAL UNIVERSITY's, Dr. M. S. Sheshgiri Campus, BELAGAVI **
 
-Engineering Exploration 2022-23(Even)
+Centre for Engineering Education and Research.
+
+> Engineering Exploration Course Project 2022-23(Even).
 
 ***
 
@@ -12,4 +14,4 @@ TEAM - C4
   3. Soham Vhadadi
   4. Sonali Jadhav
 
-Project Guide: Prof. R N Chikkanngoudar
+Project Guide: Prof. R N Chikkanngoudar.
