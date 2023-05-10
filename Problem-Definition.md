@@ -23,12 +23,12 @@ _A belagavi based private higher primary school needs prototypes of different in
                       Table 2: Observation from literature survey
 |**Sl no**|**Observation from surveys**|**Requirements**|
 |---------|--------------------------|--------------|
-|1|Weight of machine |It should be easy to carry and portable|
-|2|Cost|Machine should be build with minimum budget and should not exceed Rs-5000|
-|3|Number of operations |The machine should work fine for at least 8 to 10 attempts|
-|4|Number of objects to be pick and place at a time|1 object per cycle|
-|5|Materials to be used |Materials used to build, must be non toxic and light weight|
-|6|Dimensions of the object to be picked|5cm x 5cm x 5cm|
+|1|Weight of machine |It should be easy to carry and portable.|
+|2|Cost|Machine should be build with minimum budget and should not exceed Rs-5000.|
+|3|Number of operations |The machine should work fine for at least 8 to 10 attempts.|
+|4|Number of objects to be pick and place at a time|1 object per cycle.|
+|5|Materials to be used |Materials used to build, must be non toxic and light weight.|
+|6|Dimensions of the object to be picked|5cm x 5cm x 5cm.|
 ## 1.3 Identifying Client's Objectives
                        
                        Table 3:Objectives identified 
