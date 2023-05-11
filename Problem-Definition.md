@@ -10,7 +10,7 @@
 |5|What should be the load capacity?|100gms|Constraint|
 |6|What should be the flexibility of the robot?|3 Axes |Objective|
 |7|Do you need any indications?|Indicate green light while working and red light while at rest. |Function|
-|8|Do you want the gripper to be magnetic, mechanical claw or electric?|Mechanical claw |Function|
+|8|Do you want the gripper to be magnetic, mechanical claw or electric?|Mechanical Gripper. |Function|
 |9|What may be the dimension of the object to be picked?|5cm x 5cm x 5cm|Constraint|
 |10|Do you want the robot to be made of acrylic, wood or metal?|Acrylic |Constraint |
 |11|What should be the speed of the machine?|At least pick and load 2 boxes in 1 min. |Objective|
