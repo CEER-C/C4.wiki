@@ -16,4 +16,4 @@ TEAM - C4
 |3.| Soham Vhadadi | Computer Science|
 |4.| Sonali Jadhav | Computer Science|
 
-Project Guide: Prof. R N Chikkanngoudar.
+Project Guide: Prof. R N Chikkanngoudar
