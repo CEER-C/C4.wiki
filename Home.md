@@ -9,9 +9,11 @@ Centre for Engineering Education and Research.
 TEAM - C4
 
   Team Members:
-  1. Akash Halli
-  2. Jamuna Pulpatli
-  3. Soham Vhadadi
-  4. Sonali Jadhav
+|Sl no| Name| Branch|
+|-----|-----|-------|
+|1.| Akash Halli | Computer Science|
+|2.| Jamuna Pulpatli | Electronics and Communications|
+|3.| Soham Vhadadi | Computer Science|
+|4.| Sonali Jadhav | Computer Science|
 
 Project Guide: Prof. R N Chikkanngoudar.
