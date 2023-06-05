@@ -8,7 +8,7 @@ Centre for Engineering Education and Research.
 
 TEAM - C4
 
-Project Guide: Prof. R N Chikkanngoudar
+Project Guide: Prof. R. N. Chikkanngoudar
 
   Team Members:
 |Sl no| Name| Branch| SRN |Place| Photo |
